@@ -1,0 +1,20 @@
+{
+  "domain": "somfy_huna",
+  "name": "Somfy Huna",
+  "codeowners": ["@huna_integration"],
+  "config_flow": true,
+  "dependencies": ["bluetooth"],
+  "documentation": "https://github.com/example/somfy-huna",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": ["bleak>=0.21.1", "pycryptodome>=3.19.0", "bleak-retry-connector>=3.1.0"],
+  "version": "1.0.0",
+  "bluetooth": [
+    {
+      "local_name": "Huna*",
+      "service_uuid": "00001800-0000-1000-8000-00805f9b34fb",
+      "manufacturer_id": 1037,
+      "manufacturer_data_start": [77, 32]
+    }
+  ]
+}

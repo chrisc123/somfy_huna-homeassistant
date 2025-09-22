@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "address": "Device",
+          "name": "Name"
+        },
+        "description": "Select your Somfy Huna blind or enter the address manually.",
+        "title": "Somfy Huna Setup"
+      },
+      "bluetooth_confirm": {
+        "description": "Do you want to add the Somfy Huna blind {name}?",
+        "title": "Somfy Huna Discovered"
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid Bluetooth address format",
+      "cannot_connect": "Cannot connect to device",
+      "unknown": "Unknown error occurred"
+    },
+    "abort": {
+      "already_configured": "Device is already configured",
+      "already_in_progress": "Configuration is already in progress"
+    }
+  },
+  "common": {
+    "config": {
+      "flow_title": "Somfy Huna: {name}"
+    }
+  }
+}
